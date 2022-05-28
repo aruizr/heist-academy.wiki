@@ -16,3 +16,13 @@
 <p align="center">
   <img src="https://user-images.githubusercontent.com/63775929/170837988-97e30bf6-3fce-4fc6-a838-422a039cca7e.png">
 </p>
+
+5. Poner los nombres de los prefabs en inglés, separados por espacios si es más de una palabra y con la primera letra en mayúscula. Así mantenemos la consistencia de los nombres en todo el proyecto.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/63775929/170838244-20dae633-fbef-47be-8956-c1f02805bd93.png">
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/63775929/170838319-a9e3785b-c31d-4155-9427-a3ab19a5842a.png">
+</p>
